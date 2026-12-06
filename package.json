@@ -102,7 +102,7 @@
     "prompts": "^2.4.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@piro0919/biome-config": "github:piro0919/biome-config#v1.1.0",
     "@playwright/test": "^1.65.2",
     "@serwist/turbopack": "^9.6.0",
